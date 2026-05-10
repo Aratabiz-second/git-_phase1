@@ -11,15 +11,14 @@ Claude Code の skill 機能を使って、AWS コスト確認を自動化する
 
 ---
 
-## スキルの種類
+## 公開しているスキル
 
 | フォルダ | 内容 |
 |---|---|
-| `aws-cost-explorer/` | **汎用版**：すべてのサービスをリソース確認の対象にします |
-| `aws-cost-explorer-personal/` | **カスタマイズ例**：Route 53・Tax を想定内コストとして除外しています |
+| `aws-cost-explorer/` | AWSコスト確認用の汎用版スキルです。すべてのサービスをリソース確認の対象にします |
 
-基本は **`aws-cost-explorer/`（汎用版）** をお使いください。
-ご自身の環境で想定内のサービスがある場合は、`aws-cost-explorer-personal/` を参考に SKILL.md を編集してください。
+このリポジトリでは、配布用の汎用版のみを公開しています。
+ご自身の環境で想定内のサービスがある場合は、`aws-cost-explorer/SKILL.md` をコピーして個別にカスタマイズしてください。
 
 ---
 
@@ -48,14 +47,10 @@ AWSコンソール → 「コスト管理」→「Cost Explorer」→「Cost Exp
 
 ## インストール方法
 
-使用したいスキルのフォルダを `~/.claude/skills/` にコピーするだけです。
+スキルのフォルダを `~/.claude/skills/` にコピーするだけです。
 
 ```bash
-# 汎用版を使う場合
 cp -r aws-cost-explorer ~/.claude/skills/
-
-# カスタマイズ例を使う場合
-cp -r aws-cost-explorer-personal ~/.claude/skills/
 ```
 
 ---
@@ -75,4 +70,3 @@ AWSのコストを確認して
 ```
 どのサービスにいくらかかっているか確認して
 ```
-
